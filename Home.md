@@ -1,0 +1,7 @@
+Welcome to the rtl819x-SDK wiki!
+
+* Error Solutions
+    * FATAL: RSDK is corrupted.
+        * Are you building the code on Windows Subsystem for Linux (WSL)? WSL does not support 32bit linux binary, and RSDK can not execute on QEMU. The SDK only support native linux system.
+    * Opening Terminal Error
+        * Set environment variables: TERM and TERMINFO. You should set TERMINFO to the path of terminfo where whereis command finds. terminfo directory is usually divided into letter directories a, b, c, ... z, and each one contains term information beginning with the letter. Therefore, for example, set TERM=xterm and TERMINFO=/path/to/terminfo/directory/which/contains/"x"/directory.
