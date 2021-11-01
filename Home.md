@@ -7,5 +7,7 @@ Welcome to the rtl819x-SDK wiki!
         * Set environment variables: TERM and TERMINFO. You should set TERMINFO to the path of terminfo where whereis command finds. terminfo directory is usually divided into letter directories a, b, c, ... z, and each one contains term information beginning with the letter. Therefore, for example, set TERM=xterm and TERMINFO=/path/to/terminfo/directory/which/contains/"x"/directory.
     * No such file or directory
         * If the file exists but the error occurs, You have to install 32bit packages: lib32z1, libc6:i386 and libncurses5:i386.
-    *  libstdc++.so.6: cannot open shared object file: No such file or directory
+    * libstdc++.so.6: cannot open shared object file: No such file or directory
         * You have to install 32bit libstdc++: lib32stdc++6.
+    * fatal error: bits/libc-header-start.h: No such file or directory
+        * You have to install 32bit libc: libc6-dev-i386.
