@@ -8,4 +8,4 @@ Welcome to the rtl819x-SDK wiki!
     * No such file or directory
         * If the file exists but the error occurs, You have to install 32bit packages: lib32z1, libc6:i386 and libncurses5:i386.
     *  libstdc++.so.6: cannot open shared object file: No such file or directory
-        * You have to install 32bit libstdc++.
+        * You have to install 32bit libstdc++: lib32stdc++6.
