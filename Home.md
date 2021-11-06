@@ -11,3 +11,5 @@ Welcome to the rtl819x-SDK wiki!
         * You have to install 32bit libstdc++: lib32stdc++6.
     * fatal error: bits/libc-header-start.h: No such file or directory
         * You have to install 32bit libc: libc6-dev-i386.
+    * rsdk-linux-gcc: Command not found
+        * If the command exists but the error occurs, PATH include white space. PATH should not include that.
