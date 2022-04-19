@@ -1,5 +1,9 @@
 Welcome to the rtl819x-SDK wiki!
 
+* Preparation
+    * `sudo dpkg --add-architecture i386`
+    * `sudo apt update`
+    * `sudo apt install libc6:i386 libncurses5:i386 libstdc++6:i386 bison flex subversion zlib1g-dev lib32z1 libc6-i386`
 * Error Solutions
     * FATAL: RSDK is corrupted.
         * Are you building the code on Windows Subsystem for Linux (WSL)? WSL does not support 32bit linux binary, and RSDK can not execute on QEMU. The SDK only support native linux system.
